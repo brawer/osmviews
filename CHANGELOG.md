@@ -13,6 +13,13 @@ Conventional Commit history. Versioning follows
 the **minor** version may be breaking — see
 [RELEASING.md](RELEASING.md#choosing-the-version-number).
 
+## [0.3.11](https://github.com/brawer/osmviews/compare/v0.3.10...v0.3.11) (2026-12-28)
+
+
+### 🐞 Fixes
+
+* build with Go 1.27.5 and golang.org/x/net v0.64.0 to fix GO-2026-7038, GO-2026-7049, GO-2026-7051 and GO-2026-7052 ([#179](https://github.com/brawer/osmviews/issues/179)) ([3a39654](https://github.com/brawer/osmviews/commit/3a39654630b1f6cafc1dd577d3d387984a788bb0))
+
 ## [0.3.10](https://github.com/brawer/osmviews/compare/v0.3.9...v0.3.10) (2026-11-16)
 
 
